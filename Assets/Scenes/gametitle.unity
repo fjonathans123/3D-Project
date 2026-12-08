@@ -504,6 +504,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: Input Panel
       objectReference: {fileID: 0}
+    - target: {fileID: 1231400633357235400, guid: d077129c0933dbe42b5504334d893e57,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1231400633405862851, guid: d077129c0933dbe42b5504334d893e57,
         type: 3}
       propertyPath: m_AnchorMax.x
@@ -644,6 +649,16 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0.00090009003
       objectReference: {fileID: 0}
+    - target: {fileID: 1231400633900167192, guid: d077129c0933dbe42b5504334d893e57,
+        type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 171977210}
+    - target: {fileID: 1231400633900167192, guid: d077129c0933dbe42b5504334d893e57,
+        type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: SetActive
+      objectReference: {fileID: 0}
     - target: {fileID: 1231400634268638408, guid: d077129c0933dbe42b5504334d893e57,
         type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
@@ -662,10 +677,31 @@ PrefabInstance:
     - target: {fileID: 1231400635036616778, guid: d077129c0933dbe42b5504334d893e57,
         type: 3}
       propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1231400635192791778, guid: d077129c0933dbe42b5504334d893e57,
+        type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 171977210}
+    - target: {fileID: 1231400635192791778, guid: d077129c0933dbe42b5504334d893e57,
+        type: 3}
+      propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[1].m_MethodName
+      value: SetActive
+      objectReference: {fileID: 0}
+    - target: {fileID: 2286074813615337809, guid: d077129c0933dbe42b5504334d893e57,
+        type: 3}
+      propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: d077129c0933dbe42b5504334d893e57, type: 3}
+--- !u!1 &171977210 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2286074813615337809, guid: d077129c0933dbe42b5504334d893e57,
+    type: 3}
+  m_PrefabInstance: {fileID: 171977209}
+  m_PrefabAsset: {fileID: 0}
 --- !u!114 &298035096 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 1231400634418902586, guid: d077129c0933dbe42b5504334d893e57,
@@ -1289,6 +1325,8 @@ GameObject:
   m_Component:
   - component: {fileID: 1029958158}
   - component: {fileID: 1029958157}
+  - component: {fileID: 1029958160}
+  - component: {fileID: 1029958159}
   m_Layer: 0
   m_Name: No More Magic
   m_TagString: Untagged
@@ -1407,6 +1445,33 @@ Transform:
   m_Father: {fileID: 0}
   m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1029958159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1029958156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8029b240c44b5245a84435701ec2888, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mainMenuMusic: {fileID: 0}
+  gameplayMusic: {fileID: 0}
+  asr: {fileID: 0}
+--- !u!114 &1029958160
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1029958156}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 66e7b925818d3034d8fa2db5e2d13240, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1121569052
 GameObject:
   m_ObjectHideFlags: 0
