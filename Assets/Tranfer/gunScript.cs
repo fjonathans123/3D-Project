@@ -54,6 +54,7 @@ public class gunScript : MonoBehaviour
 
     int ignoreLayer;
 
+    private SFXSource source;
     private void Awake()
     {
         ignoreLayer = LayerMask.GetMask("EnemyHitbox");
@@ -79,6 +80,7 @@ public class gunScript : MonoBehaviour
         element = GameObject.FindGameObjectWithTag("Player").GetComponent<ElementController>();
         data = GameObject.FindGameObjectWithTag("stats").GetComponent<gameData>();
         cm = GameObject.FindGameObjectWithTag("UI").GetComponentInChildren<CrosshairManager>();
+        source = GameObject.FindGameObjectWithTag("SFX").GetComponent<SFXSource>();
         readyToShoot = true;
         currentAmmoMagazine = magazineSize;
         totalAmmo = MaxAmmo - magazineSize;
@@ -226,7 +228,17 @@ public class gunScript : MonoBehaviour
         float y = Random.Range(-spread, spread);   
         
         Vector3 direction = fpsCamera.transform.forward + new Vector3(x, y, 0);
-        soundManager.PlaySound("playerShoot");
+        //soundManager.PlaySound("playerShoot");
+        switch (weaponType.selectedweapon)
+        {
+            case 0:
+                source.PlaySFX(source.gameplayAudio[0]);
+                break;
+
+            case 1:
+                source.PlaySFX(source.gameplayAudio[1]);
+                break;
+        }
         muzzleFlash.Play();
         RaycastHit hit;
         BulletSpawn();
